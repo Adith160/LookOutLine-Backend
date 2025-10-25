@@ -63,6 +63,7 @@ app.use(express.json()); // Parse JSON request bodies
 const allowedOrigins = [
   "http://localhost:5173",
   "https://lookoutline.com",
+  "https://look-out-line-frontend.vercel.app",
   /^http:\/\/localhost:\d+$/,
 ];
 
